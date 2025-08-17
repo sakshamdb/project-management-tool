@@ -4,7 +4,7 @@ A full-stack web application for managing projects, tasks, and teams, inspired b
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **User Authentication:** Signup/Login with JWT-based authentication.  
 - **Boards & Tasks:** Create boards, add tasks, assign users, and move tasks across columns.  
@@ -14,7 +14,7 @@ A full-stack web application for managing projects, tasks, and teams, inspired b
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer       | Technology |
 |------------|------------|
@@ -26,7 +26,7 @@ A full-stack web application for managing projects, tasks, and teams, inspired b
 
 ---
 
-## ⚡ Getting Started
+##  Getting Started
 
 ### 1. Clone the repository
 ```bash
